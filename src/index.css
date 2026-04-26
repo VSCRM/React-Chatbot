@@ -1,0 +1,62 @@
+/* App.css */
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+.app-container {
+  max-width: 600px;
+  margin: 0 auto;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-messages-container {
+  flex-grow: 1;
+  margin-top: 20px;
+  overflow-y: scroll;
+  scrollbar-width: none;
+}
+
+.chat-message-user, .chat-message-robot {
+  display: flex;
+  align-items: start;
+  margin-bottom: 20px;
+}
+
+.chat-message-user { justify-content: flex-end; }
+
+.chat-message-text {
+  background-color: rgb(238, 238, 238);
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin: 0 10px;
+  max-width: 300px;
+}
+
+.chat-message-profile { width: 45px; }
+
+.chat-input-container {
+  display: flex;
+  margin-bottom: 60px;
+}
+
+.chat-input {
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  flex-grow: 1;
+}
+
+.send-button {
+  background-color: rgb(25, 135, 84);
+  color: white;
+  padding: 12px 20px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+}
