@@ -1,24 +1,32 @@
+import robotImg from '../../assets/robot.png';
+import userImg from '../../assets/user.png';
+
 export default function ChatMessage({ message, sender }) {
+	const avatar = sender === 'robot' ? robotImg : userImg;
+
 	return (
-		<div classname={
+		<div className={
 			sender === 'user'
 				? 'chat-message-user'
 				: 'chat-message-robot'
 		}>
 			{sender === 'robot' && (
-				<img src="robot.png"
+				<img
+					src={avatar}
 					className="chat-message-profile"
-					alt="robot" />
+					alt="robot"
+				/>
 			)}
 			<div className="chat-message-text">
 				{message}
 			</div>
 			{sender === 'user' && (
-				<img src="user.png"
+				<img
+					src={avatar}
 					className="chat-message-profile"
-					alt="user" />
+					alt="user"
+				/>
 			)}
-
 		</div>
-	)
+	);
 }
