@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Chatbot } from 'supersimpledev';
 
 export default function ChatInput({ chatMessages, setChatMessages }) {
 	const [inputText, setInputText] = useState('');
@@ -15,7 +16,7 @@ export default function ChatInput({ chatMessages, setChatMessages }) {
 		const newChatMessages = [...chatMessages, userMessage];
 		setChatMessages(newChatMessages);
 
-		const response = window.Chatbot.getResponse(inputText);
+		const response = Chatbot.getResponse(inputText);
 
 		setChatMessages([
 			...newChatMessages,
