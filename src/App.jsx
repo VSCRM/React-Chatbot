@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import ChatMessages from './components/chats/ChatMessages';
 import ChatInput from './components/chats/ChatInput';
-import './index.css';
+import './app.css';
 
 function App() {
 	const [chatMessages, setChatMessages] = useState([
