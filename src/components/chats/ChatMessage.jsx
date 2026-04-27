@@ -1,5 +1,6 @@
 import robotImg from '../../assets/robot.png';
 import userImg from '../../assets/user.png';
+import './ChatMessage.css'
 
 export default function ChatMessage({ message, sender }) {
 	const avatar = sender === 'robot' ? robotImg : userImg;
